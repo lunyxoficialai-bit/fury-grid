@@ -1,0 +1,7 @@
+.aistudio
+server
+supabase
+DEPLOY_ONLINE.md
+README.md
+*.test.ts
+*.spec.ts

@@ -1,0 +1,6 @@
+{
+  "name": "Garagem 3D — R34 GT-R Showroom",
+  "description": "Showroom automotivo 3D interativo para PC com câmera orbital livre 360° e modelo procedural realista do Nissan Skyline GT-R (R34) em uma garagem de pit-lane.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
